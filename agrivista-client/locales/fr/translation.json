@@ -1,0 +1,121 @@
+{
+  "sidebar": {
+    "dashboard": "",
+    "my_products": "",
+    "incoming_contracts": "",
+    "status_guide": "",
+    "add_product": "",
+    "marketplace_orders": "",
+    "panel_title": ""
+  },
+  "home": "Home",
+  "about": "About",
+  "marketplace": "Marketplace",
+  "contact": "Contact",
+  "logout": "Logout",
+  "login": "Login",
+  "register": "Register",
+  "farmer_account": "Farmer Account",
+  "buyer_account": "Wholesale Buyer",
+  "consumer_account": "Consumer Profile",
+  "edit_profile": "Edit Profile",
+  "go_consumer_dashboard": "Go to Consumer Dashboard",
+  "go_dashboard": "Go to Dashboard",
+  "wishlist": "Wishlist",
+  "cart": "Cart",
+  "add_product": {
+    "alerts": {
+      "success": "",
+      "failed": ""
+    },
+    "title": "",
+    "subtitle": "",
+    "fields": {
+      "name": "",
+      "description": "",
+      "image": "",
+      "category_id": "",
+      "quantity": "",
+      "unit": "",
+      "price": "",
+      "stock": "",
+      "location": "",
+      "organic": ""
+    },
+    "placeholders": {
+      "name": "",
+      "description": "",
+      "category_id": "",
+      "quantity": "",
+      "price": "",
+      "stock": "",
+      "location": ""
+    },
+    "image_upload": {
+      "change": "",
+      "click": "",
+      "hint": ""
+    },
+    "submit_btn": ""
+  },
+  "weather": {
+    "failed_advice": "",
+    "smart_weather": "",
+    "temp": "",
+    "humidity": "",
+    "ai_advisory": ""
+  },
+  "ai_chat": {
+    "error_msg": "",
+    "title": "",
+    "subtitle": "",
+    "analyzing": "",
+    "placeholder_hint": "",
+    "upload_tooltip": "",
+    "input_placeholder": ""
+  },
+  "farmer": {
+    "dashboard_title": "",
+    "live": "",
+    "dashboard_subtitle": ""
+  },
+  "common": {
+    "loading": ""
+  },
+  "stats": {
+    "total_products": "",
+    "total_products_desc": "",
+    "pending_requests": "",
+    "pending_requests_desc": "",
+    "active_contracts": "",
+    "active_contracts_desc": "",
+    "harvest_ready": "",
+    "harvest_ready_desc": ""
+  },
+  "quick_links": {
+    "my_product": "",
+    "manage_products": "",
+    "buyer_requests": "",
+    "incoming_contracts": "",
+    "lifecycle_guide": "",
+    "contract_status": ""
+  },
+  "Contract Status Guide": "",
+  "Understand each stage of the contract lifecycle": "",
+  "my_products": {
+    "alerts": {
+      "delete_confirm": "",
+      "delete_failed": ""
+    },
+    "title": "",
+    "subtitle": "",
+    "loading": "",
+    "no_products": "",
+    "organic_badge": "",
+    "stock_label": "",
+    "buttons": {
+      "edit": "",
+      "delete": ""
+    }
+  }
+}
