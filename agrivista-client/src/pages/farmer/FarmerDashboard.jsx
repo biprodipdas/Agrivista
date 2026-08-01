@@ -27,6 +27,9 @@ import {
   ChevronDown,
 } from "lucide-react";
 
+// ✅ Dynamic API Base URL Setup
+const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
+
 const FarmerDashboard = () => {
   const { t, i18n } = useTranslation();
 
@@ -42,7 +45,6 @@ const FarmerDashboard = () => {
   const [loadingAnswer, setLoadingAnswer] = useState(false);
   const [loadingWeather, setLoadingWeather] = useState(false);
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
-
 
   const [isLangDropdownOpen, setIsLangDropdownOpen] = useState(false);
 
@@ -87,7 +89,8 @@ const FarmerDashboard = () => {
   const fetchWeatherAdvice = async () => {
     setLoadingWeather(true);
     try {
-      const res = await axios.post("http://localhost:5000/api/ai/weather-advice", {
+      // ✅ Updated API Endpoint
+      const res = await axios.post(`${API_BASE_URL}/ai/weather-advice`, {
         location: "Kolkata, West Bengal",
       });
 
@@ -137,7 +140,8 @@ const FarmerDashboard = () => {
         formData.append("image", selectedImage);
       }
 
-      const res = await axios.post("http://localhost:5000/api/ai/ask-expert", formData, {
+      // ✅ Updated API Endpoint
+      const res = await axios.post(`${API_BASE_URL}/ai/ask-expert`, formData, {
         headers: { "Content-Type": "multipart/form-data" },
       });
 
@@ -196,22 +200,22 @@ const FarmerDashboard = () => {
             >
               <Menu size={20} />
             </button>
-<div>
-  <div className="flex items-center gap-2">
-    <h1 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-      {t("farmer_dashboard_title", "Farmer Dashboard")}
-    </h1>
-    <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold">
-      <Sparkles size={12} /> {t("farmer_live", "Live")}
-    </span>
-  </div>
-  <p className="text-xs sm:text-sm text-slate-500 mt-1 font-medium">
-    {t(
-      "farmer_dashboard_subtitle",
-      "Quick overview and access to your products, contracts, and AI advisory system."
-    )}
-  </p>
-</div>
+            <div>
+              <div className="flex items-center gap-2">
+                <h1 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
+                  {t("farmer_dashboard_title", "Farmer Dashboard")}
+                </h1>
+                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold">
+                  <Sparkles size={12} /> {t("farmer_live", "Live")}
+                </span>
+              </div>
+              <p className="text-xs sm:text-sm text-slate-500 mt-1 font-medium">
+                {t(
+                  "farmer_dashboard_subtitle",
+                  "Quick overview and access to your products, contracts, and AI advisory system."
+                )}
+              </p>
+            </div>
           </div>
 
           {/* 🌐 Custom Language Switcher Dropdown */}
