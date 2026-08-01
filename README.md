@@ -1,7 +1,9 @@
 # 🌾 AGRIVISTA – Full Stack AgriTech Marketplace
 
 **Live Demo:** https://agrivista-mu.vercel.app
+
 **Backend API:** https://agrivista-api.onrender.com
+
 **GitHub Repository:** https://github.com/biprodipdas/agrivista
 
 AGRIVISTA is a production-ready **AgriTech marketplace platform** that connects **Farmers, Buyers, Consumers, and Admins** in a single digital ecosystem. The platform supports product listing, contract farming, resale marketplace, inventory management, online payments, analytics, and farmer-focused smart features such as weather updates and multilingual support.
