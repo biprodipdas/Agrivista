@@ -186,7 +186,9 @@ Environment Variables:
 ## 🎓 Academic Information
 
 **Project Title:** AGRIVISTA – Full Stack AgriTech Marketplace
+
 **Degree:** B.Tech in Computer Science & Engineering
+
 **University:** Maulana Abul Kalam Azad University of Technology (MAKAUT)
 
 ---
@@ -196,7 +198,7 @@ Environment Variables:
 **Biprodip Das**
 
 * GitHub: https://github.com/biprodipdas
-* LinkedIn: Add your LinkedIn profile here
+* LinkedIn: www.linkedin.com/in/biprodip-das-048b54259
 
 ---
 
