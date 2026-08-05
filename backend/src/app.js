@@ -123,4 +123,9 @@ app.use("/api/resale-orders", resaleOrderRoutes);
 
 app.use("/api/admin", adminRoutes);
 
+// Health Check Endpoint
+app.get("/health", (req, res) => {
+  res.status(200).json({ status: "OK", message: "Server is healthy" });
+});
+
 module.exports = app;
